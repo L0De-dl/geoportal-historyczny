@@ -320,6 +320,13 @@ const stylZabudowy = {
   fillOpacity: 0.6
 };
 
+const stylZabudowy2 = {
+  color: "#8a2be2",
+  weight: 1,
+  fillColor: "#ba55d3",
+  fillOpacity: 0.6
+};
+
 const stylDrogi = {
   color: "#337ab7",
   weight: 3,
