@@ -321,9 +321,9 @@ const stylZabudowy = {
 };
 
 const stylZabudowy2 = {
-  color: "#8a2be2",
+  color: "#991b1b",
   weight: 1,
-  fillColor: "#ba55d3",
+  fillColor: "#e63946",
   fillOpacity: 0.6
 };
 
